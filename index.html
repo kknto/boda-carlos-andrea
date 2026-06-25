@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Invitación romántica a la boda de Carlos Canto y Andrea Pat."
+    />
+    <title>Carlos & Andrea | Una historia para siempre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="romantica.css" />
+    <script src="romantica.js" defer></script>
+  </head>
+  <body>
+    <div class="prelude" data-prelude>
+      <div class="prelude__glow"></div>
+      <p>Antes de llegar a este día...</p>
+      <h1>Carlos & Andrea</h1>
+      <span>hubo miradas, viajes, risas y una promesa.</span>
+      <button type="button" data-enter>Entrar a la invitación</button>
+    </div>
+
+    <audio data-wedding-audio src="assets/romantica/cancion.mp3" preload="auto" loop></audio>
+    <button class="music-toggle" type="button" data-music-toggle aria-label="Pausar música">
+      <span data-music-icon>♫</span>
+      <small data-music-label>Música</small>
+    </button>
+
+    <header class="hero" id="inicio">
+      <picture class="hero__image">
+        <source srcset="assets/romantica/foto-10.webp" type="image/webp" />
+        <img src="assets/romantica/foto-10.jpg" alt="Carlos y Andrea al atardecer" />
+      </picture>
+      <div class="hero__veil"></div>
+      <div class="petals" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <nav class="topbar" aria-label="Secciones principales">
+        <a href="#detalles">Detalles</a>
+        <a href="#galeria">Galería</a>
+        <a href="#confirmar">Confirmar</a>
+      </nav>
+
+      <div class="hero__content reveal">
+        <p class="eyebrow">Nos casamos</p>
+        <h1>Carlos <span>&</span> Andrea</h1>
+        <p class="hero__phrase">
+          Lo que un día fue casualidad, hoy es una promesa para toda la vida.
+        </p>
+        <div class="hero__meta">
+          <span>04 julio 2026</span>
+          <span>6:00 p. m.</span>
+          <span>Salón Quinta Punta Sam</span>
+        </div>
+        <a class="button button--hero" href="#detalles">Ver nuestra historia</a>
+      </div>
+
+      <a class="scroll-cue" href="#frase" aria-label="Bajar a la invitación">
+        <span></span>
+      </a>
+    </header>
+
+    <main>
+      <section class="quote-section section reveal" id="frase">
+        <p class="eyebrow">Con el corazón lleno</p>
+        <blockquote>
+          “Hay personas que llegan para cambiarlo todo. Y entonces, la vida
+          deja de ser un camino individual para convertirse en un hogar.”
+        </blockquote>
+        <p>
+          Queremos celebrar nuestro amor rodeados de quienes han sido parte de
+          nuestra historia. Tu presencia hará este día aún más especial.
+        </p>
+      </section>
+
+      <section class="story section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>Un viaje que se volvió destino</h2>
+        </div>
+        <div class="story__grid">
+          <article class="story-card reveal">
+            <span>01</span>
+            <h3>Nos elegimos</h3>
+            <p>
+              Entre días ordinarios, apareció una forma de mirarnos que hizo
+              todo distinto.
+            </p>
+          </article>
+          <article class="story-card reveal">
+            <span>02</span>
+            <h3>Creamos recuerdos</h3>
+            <p>
+              Viajes, risas, atardeceres y pequeños momentos nos enseñaron que
+              el amor también vive en lo simple.
+            </p>
+          </article>
+          <article class="story-card reveal">
+            <span>03</span>
+            <h3>Decidimos para siempre</h3>
+            <p>
+              Hoy queremos comenzar una nueva etapa, tomados de la mano y con
+              ustedes como testigos.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cinematic section reveal">
+        <div class="cinematic__photo">
+          <picture>
+            <source srcset="assets/romantica/foto-01.webp" type="image/webp" />
+            <img src="assets/romantica/foto-01.jpg" alt="Carlos y Andrea en la playa" />
+          </picture>
+        </div>
+        <div class="cinematic__text">
+          <p class="eyebrow">Una promesa</p>
+          <h2>El amor también se encuentra en el instante perfecto</h2>
+          <p>
+            Y este instante queremos guardarlo para siempre: el día en que
+            celebramos nuestra unión con las personas que más queremos.
+          </p>
+        </div>
+      </section>
+
+      <section class="details section" id="detalles">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Acompáñanos</p>
+          <h2>Detalles del evento</h2>
+        </div>
+
+        <div class="details__layout">
+          <article class="details-card reveal">
+            <span class="details-card__icon">✦</span>
+            <h3>Inicio del evento</h3>
+            <p class="details-card__date">Sábado, 4 de julio de 2026</p>
+            <p class="details-card__time">6:00 p. m.</p>
+            <div class="mini-line"></div>
+            <p class="details-card__place">Salón Quinta Punta Sam</p>
+            <p>Llegada de invitados. Ceremonia y recepción en el mismo lugar.</p>
+            <a
+              class="button"
+              href="https://www.google.com/maps/search/?api=1&query=Salon+Quinta+Punta+Sam"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver ubicación
+            </a>
+          </article>
+
+          <article class="countdown-card reveal">
+            <p class="eyebrow">Faltan</p>
+            <h3>Para nuestro gran día</h3>
+            <div class="countdown" data-wedding-date="2026-07-04T18:00:00-05:00">
+              <div><strong id="days">00</strong><span>Días</span></div>
+              <div><strong id="hours">00</strong><span>Horas</span></div>
+              <div><strong id="minutes">00</strong><span>Min</span></div>
+              <div><strong id="seconds">00</strong><span>Seg</span></div>
+            </div>
+            <p id="countdown-message" class="countdown__message" aria-live="polite"></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="itinerary section" id="itinerario">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Itinerario</p>
+          <h2>Así viviremos la noche</h2>
+          <p>
+            Estos horarios son una guía para que puedas acompañarnos desde el
+            inicio y disfrutar cada momento.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <time>6:00 p. m.</time>
+            <div>
+              <h3>Llegada de invitados</h3>
+              <p>Te recomendamos llegar con tiempo para disfrutar el inicio de este momento.</p>
+            </div>
+          </article>
+          <article class="timeline__item reveal">
+            <time>6:30 p. m.</time>
+            <div>
+              <h3>Ceremonia</h3>
+              <p>El momento en que diremos “sí” frente a las personas que amamos.</p>
+            </div>
+          </article>
+          <article class="timeline__item reveal">
+            <time>7:15 p. m.</time>
+            <div>
+              <h3>Recepción</h3>
+              <p>Una bienvenida para compartir abrazos, fotos y los primeros brindis.</p>
+            </div>
+          </article>
+          <article class="timeline__item reveal">
+            <time>8:00 p. m.</time>
+            <div>
+              <h3>Cena</h3>
+              <p>Disfrutaremos juntos una noche preparada con mucho cariño.</p>
+            </div>
+          </article>
+          <article class="timeline__item reveal">
+            <time>9:00 p. m.</time>
+            <div>
+              <h3>Brindis y primer baile</h3>
+              <p>Un instante especial para celebrar el comienzo de nuestra nueva etapa.</p>
+            </div>
+          </article>
+          <article class="timeline__item reveal">
+            <time>9:30 p. m.</time>
+            <div>
+              <h3>Fiesta</h3>
+              <p>La pista se abre para bailar, cantar y crear recuerdos juntos.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery section" id="galeria">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Momentos</p>
+          <h2>Pedacitos de nuestra historia</h2>
+        </div>
+        <div class="gallery__grid">
+          <button class="gallery__item gallery__item--wide reveal" data-lightbox="assets/romantica/foto-11.jpg">
+            <img src="assets/romantica/foto-11.jpg" alt="Carlos y Andrea en París" />
+          </button>
+          <button class="gallery__item reveal" data-lightbox="assets/romantica/foto-04.jpg">
+            <img src="assets/romantica/foto-04.jpg" alt="Carlos y Andrea de viaje" />
+          </button>
+          <button class="gallery__item reveal" data-lightbox="assets/romantica/foto-08.jpg">
+            <img src="assets/romantica/foto-08.jpg" alt="Carlos y Andrea en un castillo" />
+          </button>
+          <button class="gallery__item reveal" data-lightbox="assets/romantica/foto-09.jpg">
+            <img src="assets/romantica/foto-09.jpg" alt="Atardecer en la playa" />
+          </button>
+          <button class="gallery__item gallery__item--tall reveal" data-lightbox="assets/romantica/foto-06.jpg">
+            <img src="assets/romantica/foto-06.jpg" alt="Carlos y Andrea junto a una iglesia" />
+          </button>
+          <button class="gallery__item reveal" data-lightbox="assets/romantica/foto-07.jpg">
+            <img src="assets/romantica/foto-07.jpg" alt="Carlos y Andrea sonriendo" />
+          </button>
+          <button class="gallery__item reveal" data-lightbox="assets/romantica/foto-02.jpg">
+            <img src="assets/romantica/foto-02.jpg" alt="Andrea en París" />
+          </button>
+        </div>
+      </section>
+
+      <section class="video-section section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Un instante</p>
+          <h2>Para volver a sentirlo</h2>
+        </div>
+        <div class="video-frame">
+          <video src="assets/romantica/recuerdo.mp4" controls playsinline preload="metadata"></video>
+        </div>
+      </section>
+
+      <section class="playlist section reveal" id="playlist">
+        <div class="section-heading">
+          <p class="eyebrow">La música de la boda</p>
+          <h2>Ayúdanos a armar la playlist</h2>
+          <p>
+            Queremos que también suenen esas canciones que te recuerdan a
+            nosotros, al amor o a una buena fiesta. Si quieres, agrega tus
+            favoritas a nuestra playlist.
+          </p>
+        </div>
+        <div class="playlist__card">
+          <iframe
+            title="Playlist de la boda en Spotify"
+            src="https://open.spotify.com/embed/playlist/1BRB8Nh4Sv3tybvsc5AKgD?utm_source=generator"
+            width="100%"
+            height="352"
+            style="border: 0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+          ></iframe>
+          <a
+            class="button"
+            href="https://open.spotify.com/playlist/1BRB8Nh4Sv3tybvsc5AKgD?si=uEixO8KdSxKQYNHxpB_GmA"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Abrir playlist y agregar canciones
+          </a>
+        </div>
+      </section>
+
+      <section class="gifts section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Mesa de regalos</p>
+          <h2>Tu presencia es nuestro mejor regalo</h2>
+          <p>
+            Si deseas tener un detalle con nosotros, hemos preparado estas
+            opciones con mucho cariño.
+          </p>
+        </div>
+        <div class="gifts__grid">
+          <article class="gift-card reveal">
+            <h3>Liverpool</h3>
+            <p>Número de evento</p>
+            <strong>60006897</strong>
+            <a
+              class="button button--outline"
+              href="https://mesaderegalos.liverpool.com.mx/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ir a Liverpool
+            </a>
+          </article>
+          <article class="gift-card reveal">
+            <h3>Amazon</h3>
+            <p>Mesa de regalos</p>
+            <strong>Andrea & Carlos</strong>
+            <a
+              class="button button--outline"
+              href="https://www.amazon.com.mx/wedding/guest-view/12XCUPBKVI0C3"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver mesa
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="rsvp section reveal" id="confirmar">
+        <p class="eyebrow">Confirmación</p>
+        <h2>¿Nos acompañas?</h2>
+        <p>
+          Por favor confirma tu asistencia antes del
+          <strong>29 de junio de 2026</strong>.
+        </p>
+        <a
+          class="button button--hero"
+          href="https://forms.gle/Y1kSAo7ZCLTEurgK7"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Confirmar asistencia
+        </a>
+        <small>Tu respuesta nos ayuda a preparar cada detalle con amor.</small>
+      </section>
+    </main>
+
+    <footer>
+      <p>Carlos <span>&</span> Andrea</p>
+      <small>04 · 07 · 2026</small>
+    </footer>
+
+    <div class="lightbox" data-lightbox-modal aria-hidden="true">
+      <button type="button" data-lightbox-close aria-label="Cerrar imagen">×</button>
+      <img src="" alt="" />
+    </div>
+  </body>
+</html>
